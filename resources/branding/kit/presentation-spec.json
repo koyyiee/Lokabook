@@ -1,0 +1,57 @@
+{
+  "brand": "LokaBook",
+  "tagline": "Partner Resmi Reservasi Akomodasi & Transportasi",
+  "brief": "Platform Online Travel Agent (OTA) terpadu di Indonesia untuk pemesanan kamar hotel real-time (Traveloka LOKA API), tiket pesawat & kereta api KAI dengan denah kursi interaktif, serta pembayaran instan Crave Pay.",
+  "adjectives": [
+    "terpercaya",
+    "modern",
+    "cepat",
+    "ramah",
+    "presisi"
+  ],
+  "criteria": "Sukses: identitas unik non-klise, skalabel hingga 16 px, bekerja sempurna dalam 1-warna, menyatukan Traveloka Blue dan Action Orange.",
+  "industry": "consumer-app",
+  "mockups": [
+    "website",
+    "app-icon",
+    "payment-card",
+    "signage",
+    "social",
+    "favicon-tab"
+  ],
+  "nav": [
+    "Hotel",
+    "Tiket Pesawat",
+    "Tiket Kereta",
+    "Cek Pesanan"
+  ],
+  "brand_color": "#0194F3",
+  "greyscale": false,
+  "final": true,
+  "designer": "Antigravity Identity Team",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "The Horizon Fold",
+      "symbol": "lokabook-symbol.svg",
+      "lockup": "lokabook-lockup-horizontal.svg",
+      "stacked": "lokabook-lockup-stacked.svg",
+      "avatar": "lokabook-symbol.svg",
+      "symbol_on_tile": "lokabook-symbol-white.svg",
+      "symbol_on_dark": "lokabook-symbol.svg",
+      "lockup_on_dark": "lokabook-lockup-horizontal-white.svg",
+      "idea": "Monogram huruf L arsitektural yang dibentuk dari tiang keberangkatan dan sayap penerbangan dengan lipatan diagonal 45 derajat.",
+      "rationale": [
+        "Inisial L arsitektural yang kokoh dan terbaca jelas pada favicon 16 px hingga billboard",
+        "Lipatan diagonal 45° melambangkan tiket/itinerary yang terlipat rapi dan sudut lepas landas penerbangan",
+        "Kombinasi Traveloka Blue (kepercayaan) dan Action Orange (konversi & aksi)"
+      ]
+    }
+  ],
+  "recommendation": "The Horizon Fold — simbol paling berkarakter, memiliki rasio reduksi sempurna di layar perangkat mobile, dan menjadi fondasi sistem identitas yang solid.",
+  "next_steps": [
+    "Aset logo master dan web-icons siap digunakan di direktori resources/branding/kit/dist/",
+    "Favicon resmi telah terintegrasi ke public/favicon.ico dan public/favicon.svg",
+    "Komponen ApplicationLogo.tsx dan MainLayout.tsx telah menggunakan identitas baru"
+  ]
+}

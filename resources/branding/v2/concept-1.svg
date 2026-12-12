@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-1">
+  <title id="title-1">LokaBook Concept 1 - The Horizon Fold</title>
+  <!-- Vertical travel pillar -->
+  <path fill="#000000" d="
+    M 80 36
+    A 28 28 0 0 1 108 64
+    L 108 196
+    A 20 20 0 0 1 88 216
+    L 80 216
+    A 28 28 0 0 1 52 188
+    L 52 64
+    A 28 28 0 0 1 80 36
+    Z
+  "/>
+  <!-- Forward horizon wing launching from the L junction -->
+  <path fill="#000000" d="
+    M 92 148
+    L 188 148
+    A 34 34 0 0 1 222 182
+    A 34 34 0 0 1 188 216
+    L 112 216
+    A 20 20 0 0 1 92 196
+    Z
+  "/>
+  <!-- Dynamic negative-space travel arrow floating in upper quadrant -->
+  <path fill="#000000" d="
+    M 148 60
+    L 204 60
+    A 12 12 0 0 1 216 72
+    L 216 128
+    L 192 104
+    L 148 104
+    Z
+  "/>
+</svg>

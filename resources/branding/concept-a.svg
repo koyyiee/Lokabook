@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-a">
+  <title id="title-a">LokaBook Concept A - Horizon L</title>
+  <!-- Monogram L with forward-angled aerodynamic fold (negative space 45-deg notch) -->
+  <path fill-rule="evenodd" fill="#000000" d="
+    M 84 36
+    A 28 28 0 0 1 112 64
+    L 112 144
+    L 184 144
+    A 28 28 0 0 1 212 172
+    L 212 176
+    A 28 28 0 0 1 184 204
+    L 84 204
+    A 28 28 0 0 1 56 176
+    L 56 64
+    A 28 28 0 0 1 84 36
+    Z
+    M 112 88
+    L 168 144
+    L 112 144
+    Z
+  "/>
+</svg>

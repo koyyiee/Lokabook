@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-b">
+  <title id="title-b">LokaBook Concept B - Waypoint Crest</title>
+  <path fill-rule="evenodd" fill="#000000" d="
+    M 128 32
+    C 180 32 216 74 216 124
+    C 216 168 176 206 128 228
+    C 80 206 40 168 40 124
+    C 40 74 76 32 128 32
+    Z
+    M 128 76
+    C 104 76 84 96 84 120
+    C 84 144 104 164 128 164
+    C 152 164 172 144 172 120
+    C 172 96 152 76 128 76
+    Z
+  "/>
+</svg>

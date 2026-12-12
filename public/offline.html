@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0194F3">
+    <title>Offline — LokaBook</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+        .card {
+            max-width: 420px;
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 24px;
+            padding: 36px 28px;
+            text-align: center;
+            box-shadow: 0 18px 40px -20px rgba(11, 50, 120, 0.2);
+        }
+        .logo-box {
+            width: 68px;
+            height: 68px;
+            margin: 0 auto 20px;
+            border-radius: 18px;
+            background: #e8f6ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px;
+        }
+        h1 {
+            font-size: 20px;
+            font-weight: 800;
+            color: #0b2559;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #475569;
+            margin-bottom: 24px;
+        }
+        button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            min-height: 44px;
+            border: none;
+            border-radius: 12px;
+            background: #0194f3;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.15s ease;
+        }
+        button:hover { background: #0070ba; }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <div class="logo-box" aria-hidden="true">
+            <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+                <path fill="#0194F3" d="M 76 36 A 28 28 0 0 1 104 64 L 104 150 L 48 206 L 48 64 A 28 28 0 0 1 76 36 Z"/>
+                <path fill="#FF5E1F" d="M 118 162 L 186 162 A 28 28 0 0 1 214 190 A 28 28 0 0 1 186 218 L 62 218 Z"/>
+            </svg>
+        </div>
+        <h1>Koneksi Internet Terputus</h1>
+        <p>
+            LokaBook memerlukan koneksi internet untuk memuat ketersediaan hotel, jadwal perjalanan, dan status pesanan terbaru.
+        </p>
+        <button type="button" onclick="window.location.reload()">Coba Muat Ulang</button>
+    </main>
+</body>
+</html>

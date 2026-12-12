@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-c">
+  <title id="title-c">LokaBook Concept C - The Compass Horizon</title>
+  <!-- Horizon Ring (26px uniform band) -->
+  <path fill-rule="evenodd" fill="#000000" d="
+    M 128 36
+    A 92 92 0 1 1 127.9 36
+    Z
+    M 128 64
+    A 64 64 0 1 0 128.1 64
+    Z
+  "/>
+  <!-- Dynamic 45-degree Compass Jet Vector pointing to northeast (arrival/future) -->
+  <path fill="#000000" d="
+    M 168 88
+    L 168 152
+    L 144 136
+    L 104 168
+    L 88 152
+    L 120 112
+    L 104 88
+    Z
+  "/>
+</svg>

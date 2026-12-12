@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-2">
+  <title id="title-2">LokaBook Concept 2 - The Loka Crest</title>
+  <!-- Left Wing / Page -->
+  <path fill="#000000" d="
+    M 128 220
+    C 124 190 100 148 76 124
+    C 56 104 44 80 44 56
+    C 44 48 50 42 58 42
+    C 76 42 104 68 120 96
+    L 124 104
+    L 124 216
+    Z
+  "/>
+  <!-- Right Wing / Page (Symmetrical) -->
+  <path fill="#000000" d="
+    M 128 220
+    C 132 190 156 148 180 124
+    C 200 104 212 80 212 56
+    C 212 48 206 42 198 42
+    C 180 42 152 68 136 96
+    L 132 104
+    L 132 216
+    Z
+  "/>
+  <!-- Central Destination Pearl / Waypoint -->
+  <circle cx="128" cy="56" r="18" fill="#000000"/>
+</svg>

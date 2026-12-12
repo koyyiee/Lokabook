@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>LokaBook Logo</title><g transform="translate(-39.68 -35.84) scale(1.28)">
+  <title id="title-sym-s">LokaBook Symbol (Small Size Cut)</title>
+  <path fill="#0194F3" d="
+    M 76 32
+    A 30 30 0 0 1 106 62
+    L 106 142
+    L 46 202
+    L 46 62
+    A 30 30 0 0 1 76 32
+    Z
+  "/>
+  <path fill="#FF5E1F" d="
+    M 126 164
+    L 186 164
+    A 30 30 0 0 1 216 194
+    A 30 30 0 0 1 186 224
+    L 66 224
+    Z
+  "/>
+</g></svg>

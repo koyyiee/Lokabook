@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-b">
+  <title id="title-b">LokaBook Concept B - The Waypoint Swift</title>
+  <!-- Outer aerodynamic pin/swift silhouette with central circular aperture -->
+  <path fill-rule="evenodd" fill="#000000" d="
+    M 128 36
+    C 176 36 214 74 214 122
+    C 214 164 174 200 128 226
+    C 82 200 42 164 42 122
+    C 42 74 80 36 128 36
+    Z
+    M 128 72
+    C 100 72 78 94 78 122
+    C 78 150 100 172 128 172
+    C 156 172 178 150 178 122
+    C 178 94 156 72 128 72
+    Z
+    M 128 92
+    L 148 144
+    L 128 134
+    L 108 144
+    Z
+  "/>
+</svg>

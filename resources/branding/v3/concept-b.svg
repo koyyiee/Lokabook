@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-b">
+  <title id="title-b">LokaBook Concept B - The Waypoint Swift</title>
+  <!-- Aerodynamic travel crest: Soaring wing arch + destination pin needle -->
+  <path fill-rule="evenodd" fill="#000000" d="
+    M 128 44
+    C 168 44 204 74 212 114
+    C 216 136 208 162 188 184
+    L 128 224
+    L 68 184
+    C 48 162 40 136 44 114
+    C 52 74 88 44 128 44
+    Z
+    M 128 80
+    C 152 80 172 100 172 124
+    C 172 148 152 168 128 168
+    C 104 168 84 148 84 124
+    C 84 100 104 80 128 80
+    Z
+    M 128 100
+    L 142 136
+    L 128 128
+    L 114 136
+    Z
+  "/>
+</svg>
